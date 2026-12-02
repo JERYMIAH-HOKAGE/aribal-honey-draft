@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and order | Aribal Honey · Bee Queen Colony</title>
+  <meta name="description" content="Order raw local honey from Aribal Honey in Fort Myers, FL. Choose your flavors and sizes, or call or text 239 994 5661.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Aribal Honey · Bee Queen Colony">
+  <meta property="og:description" content="Raw, unfiltered local honey from Southwest Florida.">
+  <meta property="og:image" content="img/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1" defer></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link button-sm" href="#main">Skip to content</a>
+
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand title-3" href="index.html" aria-label="Aribal Honey home">
+        <img src="img/favicon.svg" alt="" width="28" height="28"> Aribal Honey
+      </a>
+      <ul class="nav-links title-4">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" aria-current="page">Contact us</a></li>
+      </ul>
+      <a class="btn btn-primary button-sm nav-cta" href="contact.html#order">Order honey</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="heading-3" href="index.html">Home</a>
+    <a class="heading-3" href="products.html">Products</a>
+    <a class="heading-3" href="contact.html" aria-current="page">Contact us</a>
+    <a class="btn btn-honey button-md btn-lg" href="contact.html#order">Order honey</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow caption-3">Contact us</span>
+        <h1 class="heading-2">Order your honey<br>or say hello</h1>
+        <p class="body-3 muted">Send your order below and we will confirm your total and pickup details. Prefer to talk? Call or text anytime.</p>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;" id="order">
+      <div class="container contact-grid">
+        <div class="card">
+          <form id="order-form" class="form" novalidate data-endpoint="">
+            <div>
+              <h2 class="heading-5">Custom order form</h2>
+              <p class="body-6 muted">Fields marked <span style="color:var(--honey-deep)">*</span> are required. Nothing is charged until we confirm with you.</p>
+            </div>
+
+            <div class="selected-product" hidden aria-live="polite">
+              <img src="" alt="">
+              <div><p class="caption-3 muted">You selected</p><p class="title-3" data-name></p><p class="caption-5 muted" data-meta></p></div>
+            </div>
+
+            <div class="field">
+              <label class="title-4" for="product">Product</label>
+              <select id="product" name="product"></select>
+            </div>
+
+            <div class="field">
+              <span class="title-4" id="flavors-label">Flavors <span class="req">*</span></span>
+              <div class="flavor-pick" role="group" aria-labelledby="flavors-label"></div>
+              <span class="err caption-5" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="title-4" for="size">Size <span class="req">*</span></label>
+                <select id="size" name="size" required></select>
+                <span class="err caption-5" role="alert"></span>
+              </div>
+              <div class="field">
+                <label class="title-4" for="qty">Quantity <span class="req">*</span></label>
+                <input id="qty" name="quantity" type="number" min="1" value="1" inputmode="numeric" required>
+                <span class="err caption-5" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="title-4" for="name">Full name <span class="req">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <span class="err caption-5" role="alert"></span>
+              </div>
+              <div class="field">
+                <label class="title-4" for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="239 555 0142">
+                <span class="err caption-5" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="title-4" for="email">Email <span class="req">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <span class="err caption-5" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label class="title-4" for="fulfillment">Pickup or delivery</label>
+              <select id="fulfillment" name="fulfillment">
+                <option>Pickup</option>
+                <option>Delivery, ask about availability</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="title-4" for="notes">Notes</label>
+              <textarea id="notes" name="notes" placeholder="How many of each flavor, gift wrapping, event dates, anything else"></textarea>
+              <span class="err caption-5" role="alert"></span>
+            </div>
+
+            <button class="btn btn-primary btn-lg button-md" type="submit">Send my order request</button>
+          </form>
+
+          <div class="success" role="status">
+            <i class="ph-fill ph-check-circle" style="font-size:40px;color:var(--honey-deep)" aria-hidden="true"></i>
+            <h2 class="heading-5">Order request sent. Thank you, <span data-success-name></span>.</h2>
+            <p class="body-3 muted">We will reach out shortly to confirm your total and pickup details.</p>
+            <div><a class="btn btn-ghost button-md" href="products.html">Back to products</a></div>
+          </div>
+        </div>
+
+        <aside class="card" aria-label="Contact details">
+          <ul class="info-list">
+            <li><i class="ph ph-phone" aria-hidden="true"></i><div><p class="title-3">Call or text</p><a class="body-3 muted" href="tel:+12399945661">239 994 5661</a></div></li>
+            <li><i class="ph ph-envelope-simple" aria-hidden="true"></i><div><p class="title-3">Email</p><p class="body-3 muted">{{email address}}</p></div></li>
+            <li><i class="ph ph-map-pin" aria-hidden="true"></i><div><p class="title-3">Based in</p><p class="body-3 muted">Fort Myers, Florida 33914</p></div></li>
+            <li><i class="ph ph-storefront" aria-hidden="true"></i><div><p class="title-3">Find us at the market</p><p class="body-3 muted">{{Market name, day and hours}}</p></div></li>
+          </ul>
+          <img src="img/owner-booth.jpg" alt="The beekeeper at the Aribal Honey stand" style="border-radius:16px;margin-top:var(--s6);aspect-ratio:4/3;object-fit:cover;width:100%" loading="lazy">
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <p class="title-3">Aribal Honey · Bee Queen Colony</p>
+        <p class="body-6 muted">Fort Myers, Florida · <a href="tel:+12399945661">239 994 5661</a></p>
+      </div>
+      <div class="foot-links body-6">
+        <a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html">Contact us</a><a href="privacy.html">Privacy and terms</a>
+      </div>
+      <p class="caption-5 muted">© <span data-year></span> Aribal Honey. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
