@@ -319,3 +319,16 @@ footer { border-top: 1px solid var(--line); padding: var(--s8) 0; margin-top: va
 .split img.keeper-photo { object-position: 55% 30%; }
 .hero-media .hero-badge img { width: 40px; height: 40px; object-fit: cover; flex: none; }
 .flavor-pick label { white-space: nowrap; }
+
+/* Legal page */
+.legal { display: grid; gap: var(--s4); }
+.legal > * { max-width: 760px; }
+.legal h2 { margin-top: var(--s6); scroll-margin-top: 96px; }
+.legal h2:first-child { margin-top: 0; }
+.legal h3 { margin-top: var(--s4); }
+.legal ul { margin: 0; padding-left: var(--s5); display: grid; gap: var(--s2); }
+.legal strong { color: var(--ink); font-weight: 600; }
+.legal-rule { border: 0; border-top: 1px solid var(--line); margin: var(--s7) 0 0; }
+.legal-toc { display: flex; gap: var(--s5); }
+.legal-toc a { color: var(--honey-deep); font-weight: 600; text-decoration: none; }
+.legal-toc a:hover { text-decoration: underline; }
