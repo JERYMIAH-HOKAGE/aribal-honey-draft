@@ -307,3 +307,15 @@ footer { border-top: 1px solid var(--line); padding: var(--s8) 0; margin-top: va
   .mobile-menu a { transform: none; }
   .reveal-text .w { color: #fff; }
 }
+
+/* Logo */
+.brand .brand-mark { width: 36px; height: 36px; border-radius: 8px; }
+.brand svg { display: none; }
+.foot-logo { width: 160px; height: auto; margin-bottom: var(--s3); }
+.aside-logo { width: 100%; max-width: 280px; height: auto; margin: 0 auto var(--s6); }
+
+/* Story photo: let aspect-ratio win over the height attribute */
+.split img { height: auto; }
+.split img.keeper-photo { object-position: 55% 30%; }
+.hero-media .hero-badge img { width: 40px; height: 40px; object-fit: cover; flex: none; }
+.flavor-pick label { white-space: nowrap; }
